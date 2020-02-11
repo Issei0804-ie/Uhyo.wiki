@@ -1,0 +1,13 @@
+|  |型  |補足  |
+|---|---|---|
+|RoomInfo  |  |  |
+|RoomNumber|int(8)  |  |
+|HostUser  |varchar(255)  |  |
+|ClientUser  |varchar(255)  |  |
+|  |  |  |
+|UserInfo  |  |  |
+|UserName  |varchar(255)  |  |
+|UserId  |int(8) unsigned  |  |
+|Win  |int(8) unsigned  |  |
+|Lose  |  |int(8) unsigned  |
+|Match  |  |int(8) unsigned  |
