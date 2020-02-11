@@ -1,1 +1,1 @@
-DBのテーブル設定等
+<a href ="https://github.com/Issei0804-ie/Uhyo/wiki/Table">テーブル設定</a>
