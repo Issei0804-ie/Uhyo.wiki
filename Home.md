@@ -1,1 +1,5 @@
-<a href ="https://github.com/Issei0804-ie/Uhyo/wiki/Table">テーブル設定</a>
+# UX
+- [画面遷移](https://github.com/Issei0804-ie/Uhyo/wiki/%E9%AA%A8%E7%B5%84%E3%81%BF)
+
+# DB
+- [Table](https://github.com/Issei0804-ie/Uhyo/wiki/Table)
