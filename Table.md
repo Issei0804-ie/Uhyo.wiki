@@ -2,7 +2,7 @@
 
 |カラム名 or テーブル名  |型  |補足  |
 |---|---|---|
-|RoomInfo  |  |  |
+|RoomInfos  |  |  |
 |RoomNumber|int(8)  |  |
 |HostUser  |varchar(255)  |  |
 |ClientUser  |varchar(255)  |  |
@@ -11,12 +11,13 @@
 
 |Key  |Value  |補足  |
 |---|---|---|
-|uniqueID  |UserName  |  | 
+|uniqueID  |UserName  | uniqueIDはバックエンドで作成 | 
 
 
 ローカルのDBMS
 |カラム名 or テーブル名  |型  |補足  |
-|UserInfo  |  |  |
+|---|---|---|
+|User  |  |  |
 |UserName  |varchar(255)  |  |
 |Win  |int(8) unsigned  |  |
 |Lose  |int(8) unsigned  |  |
