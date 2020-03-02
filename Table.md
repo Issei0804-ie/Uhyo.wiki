@@ -11,11 +11,11 @@
 
 |Key  |Value  |補足  |
 |---|---|---|
-|uniqueID  |UserName  | 
+|uniqueID  |UserName  |  | 
 
 
 ローカルのDBMS
-
+|カラム名 or テーブル名  |型  |補足  |
 |UserInfo  |  |  |
 |UserName  |varchar(255)  |  |
 |Win  |int(8) unsigned  |  |
