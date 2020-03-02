@@ -8,15 +8,16 @@
 |ClientUser  |varchar(255)  |  |
 
 クラウドのKVS
+
 |Key  |Value  |補足  |
 |---|---|---|
-|UserId  |UserName  |  |
+|uniqueID  |UserName  | 
 
 
 ローカルのDBMS
+
 |UserInfo  |  |  |
 |UserName  |varchar(255)  |  |
-|UserId  |int(8) unsigned  |  |
 |Win  |int(8) unsigned  |  |
 |Lose  |int(8) unsigned  |  |
 |Match  |int(8) unsigned  | |
