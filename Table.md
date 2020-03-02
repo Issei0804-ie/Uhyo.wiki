@@ -7,12 +7,15 @@
 |HostUser  |varchar(255)  |  |
 |ClientUser  |varchar(255)  |  |
 
-クラウドのKVS
+クラウドのKVS(Number[0])
 
 |Key  |Value  |補足  |
 |---|---|---|
 |uniqueID  |UserName  | uniqueIDはバックエンドで作成 | 
 
+クラウドのKVS(Number[1])
+Bearerヘッダを用いて認証を行うために使用する。
+別のAPIがよしなにやってくれるため気にする必要なし！
 
 ローカルのDBMS
 |カラム名 or テーブル名  |型  |補足  |
