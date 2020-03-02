@@ -15,3 +15,4 @@
 # Data
 - [Table](https://github.com/Issei0804-ie/Uhyo/wiki/Table)
 - [マッチングシステム](https://github.com/Issei0804-ie/Uhyo/wiki/マッチングの仕組み-(シーケンス図))
+- [オンライン対戦の仕組み](https://github.com/Issei0804-ie/Uhyo/wiki/オンライン対戦仕組み)
