@@ -1,10 +1,19 @@
+クラウドのRDB
+
 |カラム名 or テーブル名  |型  |補足  |
 |---|---|---|
 |RoomInfo  |  |  |
 |RoomNumber|int(8)  |  |
 |HostUser  |varchar(255)  |  |
 |ClientUser  |varchar(255)  |  |
-|  |  |  |
+
+クラウドのKVS
+|Key  |Value  |補足  |
+|---|---|---|
+|UserId  |UserName  |  |
+
+
+ローカルのDBMS
 |UserInfo  |  |  |
 |UserName  |varchar(255)  |  |
 |UserId  |int(8) unsigned  |  |
