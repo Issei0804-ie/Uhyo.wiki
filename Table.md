@@ -11,12 +11,19 @@
 
 |Key  |Value  |補足  |
 |---|---|---|
-|uniqueID  |UserName  | uniqueIDはバックエンドで作成 | 
+|uniqueID  |otherUniqueID  | uniqueIDはバックエンドで作成 | 
 
 クラウドのKVS(Number[1])
 
-セッション管理を用いて認証を行うために使用する。
-別のAPIがよしなにやってくれるため気にする必要なし！
+|Key  |Value  |補足  |
+|---|---|---|
+|uniqueID| コマのx座標 | |
+
+クラウドのKVS(Number[2])
+
+|Key  |Value  |補足  |
+|---|---|---|
+|uniqueID| コマのx座標 | |
 
 ローカルのDBMS
 |カラム名 or テーブル名  |型  |補足  |
