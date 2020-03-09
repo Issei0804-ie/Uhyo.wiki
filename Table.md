@@ -4,8 +4,8 @@
 |---|---|---|
 |RoomInfos  |  |  |
 |RoomNumber|int(8)  |  |
-|HostUser  |varchar(255)  |  |
-|ClientUser  |varchar(255)  |  |
+|HostUserToken  |varchar(255)  |  |
+|ClientUserToken  |varchar(255)  |  |
 
 クラウドのKVS(Number[0])
 
