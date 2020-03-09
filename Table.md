@@ -15,6 +15,6 @@
 
 クラウドのKVS(Number[1])
 
-|Key  |Value  |補足  |
+|Key  |Value  |Value  |補足  |
 |---|---|---|
-|uniqueID| コマのx座標 | |
+|uniqueID| コマのx座標 | コマのy座標| list型|
