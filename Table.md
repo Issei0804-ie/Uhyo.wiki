@@ -11,7 +11,7 @@
 
 |Key  |Value  |補足  |
 |---|---|---|
-|token  |token  | uniqueIDはバックエンドで作成 | 
+|token  |OtherToken  | uniqueIDはバックエンドで作成 | 
 
 クラウドのKVS(Number[1])
 
