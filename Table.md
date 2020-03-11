@@ -8,8 +8,8 @@
 
 ルーム情報(redis[1])
 
-|key|value|value|value|
-|---|---|---|---|
+|key|value|value|
+|---|---|---|
 |RoomNumber|HostUserToken|ClientUserToken|
 |int(autoInc)|string|string|
 
