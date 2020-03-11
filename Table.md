@@ -10,8 +10,8 @@
 
 |key|value|value|value|
 |---|---|---|---|
-|RoomNumber|HostUserToken|ClientUserToken|Flag|
-|int(autoInc)|string|string|bool|
+|RoomNumber|HostUserToken|ClientUserToken|
+|int(autoInc)|string|string|
 
 認証トークンストレージ(redis[2])
 
