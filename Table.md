@@ -1,20 +1,27 @@
 クラウドのRDB
 
-|カラム名 or テーブル名  |型  |補足  |
-|---|---|---|
-|RoomInfos  |  |  |
-|RoomNumber|int(8)  |  |
-|HostUserToken  |varchar(255)  |  |
-|ClientUserToken  |varchar(255)  |  |
+キュー情報ストレージ
 
-クラウドのKVS(Number[0])
+|Key  |Value |
+|---|---|---|
+|uniqueID|"OK"|
+
+ルーム情報
+
+|key|value|value|value|
+|---|---|---|---|
+|RoomNumber|HostUserToken|ClientUserToken|Flag|
+|int(autoInc)|string|string|bool|
+
+認証トークンストレージ
 
 |Key  |Value  |補足  |
 |---|---|---|
-|token  |OtherToken  | uniqueIDはバックエンドで作成 | 
+|uniqueID|RoomNumber| uniqueIDはバックエンドで作成 | 
 
-クラウドのKVS(Number[1])
+コマ情報ストレージ
 
 |Key  |Value  |Value  |補足  |
 |---|---|---|---|
 |uniqueID| コマのx座標 | コマのy座標| list型|
+
