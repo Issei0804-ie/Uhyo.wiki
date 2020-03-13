@@ -12,7 +12,13 @@
 |---|---|---|
 |uniqueID|RoomNumber| uniqueIDはバックエンドで作成 | 
 
-コマ情報ストレージ(redis[2])
+キューストレージ(redis[2])
+
+|Key  |Values  |
+|---|---|
+|"queue"|uniqueIDs
+
+コマ情報ストレージ(redis[3])
 
 |Key  |Value  |Value  |補足  |
 |---|---|---|---|
