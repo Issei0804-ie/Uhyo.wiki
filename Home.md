@@ -6,6 +6,5 @@
 - [最終デザイン 3/19修正](https://github.com/Issei0804-ie/Uhyo/wiki/%E6%9C%80%E7%B5%82%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3(3-19%E4%BF%AE%E6%AD%A3))
 
 # Data
-- [Table](https://github.com/Issei0804-ie/Uhyo/wiki/Table)
 - [マッチングシステム](https://github.com/Issei0804-ie/Uhyo/wiki/マッチングの仕組み-(シーケンス図))
 - [オンライン対戦の仕組み](https://github.com/Issei0804-ie/Uhyo/wiki/オンライン対戦仕組み)
