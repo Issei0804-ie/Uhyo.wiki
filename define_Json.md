@@ -28,6 +28,12 @@
 |  request_type  |  string(get_board_data...etc)  |
 |  pieces  |  list(int)  |
 
+etcの一覧
+- get_board_data
+- submit_board_data
+- request_finish_game
+
+
 
 ## Response
 
