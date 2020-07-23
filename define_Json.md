@@ -1,4 +1,4 @@
-# HTTP_open
+# HTTP(/auth)
 ## Request
 
 **Body**
@@ -13,7 +13,7 @@
 | ---- | ---- |
 |  session_id  |  string  |
 
-# websocket
+# websocket(/match, /game)
 
 ## Request
 
