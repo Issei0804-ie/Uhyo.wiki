@@ -11,6 +11,7 @@
 **Body**
 |  Key  |  Value  |
 | ---- | ---- |
+|  message  |  string  |
 |  session_id  |  string  |
 
 # websocket(/match, /game)
